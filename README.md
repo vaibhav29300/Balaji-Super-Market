@@ -1,4 +1,3 @@
-# Balaji-Super-Market
 # Balaji Super Market
 
 A supermarket ordering and store management application connecting a mobile-friendly customer app with a desktop admin dashboard, barcode-assisted inventory management, and a shared PostgreSQL database.
